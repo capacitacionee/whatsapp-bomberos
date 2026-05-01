@@ -1,0 +1,129 @@
+MATERIAL: BOMBAS MONTADAS EN CAMIONES DE BOMBEROS
+Curso para aspirantes
+
+=== PROPÓSITOS ===
+Al término de la clase el participante será capaz de:
+- Operar bombas en Lucha Contra Incendio.
+- Interpretar las características de cada una de ellas.
+- Hacer uso de los recursos de cada bomba a operar.
+- Implementar técnicas y tácticas de ataque.
+
+=== TIPOS DE AUTOBOMBAS ===
+- FORESTALES: para incendios en zonas rurales y de vegetación
+- RESCATE: equipadas para rescate vehicular y médico
+- ELEVADORES: con plataforma o escalera telescópica
+- CISTERNAS: transporte de grandes volúmenes de agua
+- AERONAVES: helicópteros y aviones cisternas
+- ATAQUE RÁPIDO: unidades ligeras para intervención veloz
+- INCENDIOS ESTRUCTURALES: para edificios y estructuras urbanas
+- INDUSTRIALES: para plantas industriales y refinerías
+
+=== FUNCIONAMIENTO DE LA BOMBA CENTRÍFUGA ===
+1. El agua llega al CENTRO del impulsor, por el eje de la bomba (entrada o impulsión).
+2. Llega al centro del impulsor y GIRA con él en su interior.
+3. Por FUERZA CENTRÍFUGA sale expulsada hacia las paredes de la carcaza (forma de cuerno).
+4. Esa forma la dirige hasta la SALIDA de la bomba (descarga o expulsión).
+
+PARTES DE UNA BOMBA:
+- Impulsor o rotor
+- Eje de la bomba
+- Carcasa
+
+=== PANEL DE CONTROL ===
+MANÓMETRO: Lee la PRESIÓN DE SALIDA de la bomba. Puede ser general o individual.
+MANOVACUÓMETRO: Lee la PRESIÓN DE ENTRADA. Aguja izquierda = vacío. Aguja derecha = presión positiva.
+
+=== UNIDADES DE MEDIDA ===
+PRESIÓN:
+- 7 Kg/cm² = 100 PSI (presión para lanza regulable)
+- 10 Kg/cm² = 150 PSI
+- 7 bar = 100 lbs/pulg²
+
+CAUDAL:
+- 475 L/min = 125 GPM (lanza con manguera de 1½ pulgada)
+
+EQUIVALENCIAS:
+- 1 Litro = 0,26 Galones
+- 1 Galón = 3,78 Litros
+- Tanque de 500 galones = 2.000 litros
+
+=== MEDIDAS DE MANGUERAS ===
+25mm (1 pulg)     → hasta 200 l/min → 50 GPM
+38mm (1½ pulg)    → hasta 475 l/min → 125 GPM
+45mm (1¾ pulg)    → hasta 700 l/min → 175 GPM
+52mm (2 pulg)     → hasta 1.000 l/min → 250 GPM
+63mm (2½ pulg)    → hasta 1.400 l/min → 350 GPM
+
+=== OPERACIÓN CON AGUA DEL TANQUE ===
+1. Detener la unidad donde se desea.
+2. Colocar el freno de mano.
+3. Abrir paso de tanque a bomba y acoplar la bomba.
+4. Abrir al menos una expulsión.
+5. Llevar las RPM buscando la presión deseada.
+
+VENTAJAS: Estacionar cerca del siniestro.
+LIMITACIONES: Tanque de 2.400 lts a 1.600 lts/min = solo 1½ minuto de autonomía.
+
+=== OPERACIÓN POR SUCCIÓN ===
+1. Detener cerca del recurso hídrico.
+2. Colocar el freno manual.
+3. Acoplar la bomba (paso tanque→bomba CERRADO).
+4. Sumergir conducto semirrígido con válvula de pie mínimo 0,80 mts.
+5. Abrir válvula de impulsión.
+6. Accionar la bomba de vacío.
+7. Leer manovacuómetro: aguja debe moverse a la IZQUIERDA.
+8. Al llegar agua: dejar de accionar la bomba de vacío.
+
+LIMITACIONES: No superar diferencia de altura de 7 mts con el recurso hídrico.
+
+=== OPERACIÓN POR PRESIÓN POSITIVA (HIDRANTE) ===
+1. Detener en lugar estratégico (mínimo 50 mts recomendados).
+2. Colocar el freno de mano.
+3. Habilitar entrada de agua, con válvula descarga del tanque CERRADA.
+4. Controlar manovacuómetro: aguja hacia la DERECHA.
+5. Abrir expulsión MUY LENTAMENTE.
+6. Acoplar bomba y llevar RPM buscando presión deseada.
+
+RECOMENDACIÓN: Si la presión baja de 25 PSI → bajar las RPM. El manovacuómetro NUNCA debe indicar 0 o negativo.
+
+=== CAVITACIÓN ===
+DEFINICIÓN: Cuando se quiere bombear MÁS AGUA DE LA QUE ENTRA.
+CONSECUENCIA: Destrucción completa de la bomba si continúa.
+
+INDICADORES:
+- Presión intermitente o pérdida de caudal.
+- Aumento de RPM sin aumento de caudal o presión.
+- Excesiva vibración de la bomba.
+- Sonido similar a arena pasando por la bomba.
+
+CONTROL: El manovacuómetro debe indicar siempre más de 25 PSI.
+
+=== GOLPE DE ARIETE ===
+DEFINICIÓN: Modificación brusca de presión por cierre repentino de una válvula.
+CÓMO PREVENIR:
+- Abrir y cerrar válvulas de forma suave y progresiva.
+- Acelerar y desacelerar suavemente.
+- Cerrar lanzas lentamente, especialmente las de mucho caudal.
+
+=== RECALENTAMIENTO ===
+PROBLEMA: Si se acopla la bomba sin sacar agua → agua se recalienta en el interior.
+SOLUCIÓN: Abrir válvula de recirculación o una expulsión para reemplazar el agua caliente.
+IMPORTANTE: La válvula de recirculado debe estar CERRADA durante la operación normal.
+
+=== VÁLVULA DE TRANSFERENCIA (BOMBAS MULTIETAPA) ===
+POSICIÓN VOLUMEN (PARALELO): Mayor caudal, presión estándar.
+POSICIÓN PRESIÓN (SERIE): Mismo caudal, DOBLE presión.
+
+REGLA: Usar posición PRESIÓN hasta los 2/3 de la capacidad nominal.
+Si se necesita más caudal → cambiar a posición VOLUMEN.
+
+Al cambiar de posición mientras opera:
+- Control manual: reducir presión por debajo de 75 PSI.
+- Control eléctrico: reducir por debajo de 250 PSI.
+
+=== MANTENIMIENTO PREVENTIVO ===
+1. Abrir todos los drenajes de bomba y tuberías.
+2. Operar funciones y asegurar que bombee agua limpia.
+3. Realizar todos los movimientos que posee la bomba.
+4. Lubricar las piezas con movimiento.
+5. Cerrar todo y dejar vaciar.
